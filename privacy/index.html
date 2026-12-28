@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - LeadPulse | Technospheric</title>
+  <meta name="description" content="Official Chrome Web Store Privacy Policy and Limited Use disclosures for LeadPulse - Local Business Workspace (v4.0.0) by Technospheric.">
+  <link rel="icon" href="/leadpulse/logo.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#090b16; --card:#11162a; --border:#252f52; --text:#e2e8f0; --heading:#ffffff; --muted:#94a3b8; --accent:#818cf8; --green:#34d399; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 30px; flex-wrap: wrap; gap: 12px; }
+    header a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    h1 { font-size: 32px; color: var(--heading); margin-bottom: 8px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 19px; color: var(--heading); margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    p, li { font-size: 14.5px; color: var(--text); margin-bottom: 10px; }
+    ul { padding-left: 22px; }
+    .callout { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--green); border-radius: 10px; padding: 16px 18px; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; background: var(--card); border-radius: 10px; overflow: hidden; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #19213d; color: #fff; font-weight: 700; }
+    code { background: #1e293b; color: #a5b4fc; padding: 2px 6px; border-radius: 4px; font-size: 12.5px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="https://technosphericcom-pixel.github.io/leadpulse/">&larr; Back to LeadPulse</a>
+      <a href="https://technospheric.com" target="_blank" rel="noopener noreferrer">technospheric.com</a>
+    </header>
+
+    <h1>Privacy Policy &amp; Data Disclosures</h1>
+    <div class="meta">
+      <strong>Extension:</strong> LeadPulse - Local Business Workspace &middot;
+      <strong>Version:</strong> 4.0.0 &middot;
+      <strong>Effective Date:</strong> December 28, 2026 &middot;
+      <strong>Publisher:</strong> Technospheric (<a href="https://technospheric.com" style="color:var(--accent)">technospheric.com</a>)
+    </div>
+
+    <div class="callout">
+      <strong>Single Purpose Statement:</strong> LeadPulse helps users capture, format, and organize publicly visible local business directory listings into a local workspace, manage follow-up pipelines, optionally enrich public contact details on user request, and export spreadsheet or CRM-ready files.
+    </div>
+
+    <h2>1. Local-First Architecture &amp; Zero Tracking</h2>
+    <p>LeadPulse runs client-side inside Google Chrome and Chromium-based browsers. We do <strong>not</strong> operate tracking servers, analytics endpoints, telemetry pipelines, or remote user databases. All organized business listings, notes, tags, auto-tag rules, Do-Not-Contact entries, search presets, export profiles, watchlists, and settings remain stored locally on your device using IndexedDB and <code>chrome.storage.local</code>.</p>
+
+    <h2>2. Chrome Web Store Limited Use Compliance</h2>
+    <p>LeadPulse adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements:</p>
+    <ul>
+      <li><strong>No Data Selling:</strong> We never sell, rent, license, or transfer user data or organized listings to third parties or data brokers.</li>
+      <li><strong>No Unrelated Use:</strong> Data is used solely to fulfill the extension's single local workspace purpose.</li>
+      <li><strong>No Creditworthiness / Advertising Use:</strong> Organized data is never used for personalized advertising, profiling, creditworthiness, or lending decisions.</li>
+      <li><strong>No Human Access:</strong> No human at Technospheric reads or inspects your workspace records or search history.</li>
+    </ul>
+
+    <h2>3. Permissions &amp; Technical Justifications</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Why It Is Needed</th></tr></thead>
+      <tbody>
+        <tr><td><code>activeTab</code></td><td>Reads publicly visible business details from the active directory tab only when explicitly initiated by the user.</td></tr>
+        <tr><td><code>alarms</code></td><td>Runs lightweight local checks for Manifest V3 service worker keepalive, enrichment/webhook retries, and optional daily follow-up or watchlist reminders.</td></tr>
+        <tr><td><code>notifications</code></td><td>Shows optional desktop notifications when a user-initiated job finishes or when enabled follow-up/watchlist reminders are due.</td></tr>
+        <tr><td><code>scripting</code></td><td>Injects the directory reader script into matching supported directory tabs strictly upon explicit user action.</td></tr>
+        <tr><td><code>sidePanel</code></td><td>Displays the core LeadPulse workspace inside Chrome's native Side Panel alongside the active tab.</td></tr>
+        <tr><td><code>storage</code></td><td>Saves preferences, Do-Not-Contact list, auto-tag rules, presets, export profiles, watchlists, and custom templates locally on the device.</td></tr>
+        <tr><td><code>unlimitedStorage</code></td><td>Prevents browser 5MB quota failures when users store large local business directories in IndexedDB.</td></tr>
+        <tr><td>Regional map URLs (19 domains)</td><td>Limits directory reading strictly to supported public map search and listing pages. The broad <code>tabs</code> permission is not used.</td></tr>
+        <tr><td><code>optional_host_permissions</code><br>(<code>http://*/*</code>, <code>https://*/*</code>)</td><td>Requested strictly at runtime when the user clicks an optional outbound feature: Public Website Contact Enrichment, MX email verification (<code>dns.google/resolve</code>), connected spreadsheets, custom webhooks, or direct CRM API sync.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. What We Do Not Access</h2>
+    <ul>
+      <li>No passwords, account credentials, session cookies, or private messages.</li>
+      <li>No browsing history outside user-initiated directory actions.</li>
+      <li>No unattended messaging: WhatsApp and Email buttons prepare drafts strictly for manual user review and never send messages automatically.</li>
+    </ul>
+
+    <h2>5. User Control, Portability &amp; Deletion</h2>
+    <ul>
+      <li><strong>Export Anytime:</strong> Export to Excel (.xlsx), formula-safe CSV, delta CSV, vCard, GeoJSON, KML, or full workspace JSON backup.</li>
+      <li><strong>Permanent Deletion:</strong> Click <strong>Clear</strong> in Prospects or uninstall LeadPulse from <code>chrome://extensions/</code> to erase all local storage immediately.</li>
+      <li><strong>Security:</strong> CSV formula injection defense neutralizes cells beginning with <code>=</code>, <code>+</code>, <code>-</code>, <code>@</code>, tab, or carriage return. SSRF protection blocks loopback, RFC 1918 private networks, and cloud metadata IPs.</li>
+    </ul>
+
+    <h2>6. Independent Tool &amp; Trademark Disclaimer</h2>
+    <p>LeadPulse is an independent productivity tool published by Technospheric (<code>technospheric.com</code>). It is not affiliated with, endorsed by, or sponsored by Google LLC, Meta Platforms Inc., WhatsApp LLC, HubSpot Inc., Pipedrive O&Uuml;, Zoho Corporation, Salesforce Inc., or Intuit Mailchimp.</p>
+
+    <h2>7. Contact</h2>
+    <p>Publisher: <strong>Technospheric</strong> &middot; Website: <a href="https://technospheric.com" target="_blank" rel="noopener noreferrer">https://technospheric.com</a> &middot; Support: <a href="mailto:support@technospheric.com">support@technospheric.com</a></p>
+
+    <footer>&copy; 2026 Technospheric. All rights reserved.</footer>
+  </div>
+</body>
+</html>

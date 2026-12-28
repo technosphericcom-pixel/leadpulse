@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeadPulse - Local Business Workspace | Technospheric</title>
+  <meta name="description" content="Organize public local business listings, manage Focus Mode follow-ups, apply local auto-tag rules, and export CRM-ready spreadsheets locally in Chrome.">
+  <link rel="icon" href="./logo.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#090b16; --card:#11162a; --border:#252f52; --text:#f1f5f9; --muted:#94a3b8; --accent:#6366f1; --cyan:#38bdf8; --green:#34d399; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: radial-gradient(circle at top right, #1e1b4b 0%, var(--bg) 52%); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand strong { font-size: 20px; display: block; line-height: 1.1; }
+    .brand small { color: var(--muted); font-size: 12px; }
+    nav { display: flex; gap: 18px; align-items: center; font-size: 14px; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .hero { padding: 56px 0 36px; text-align: center; }
+    .badge { display: inline-block; padding: 5px 14px; border-radius: 999px; background: rgba(52,211,153,.14); color: var(--green); border: 1px solid rgba(52,211,153,.3); font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; letter-spacing: -0.02em; max-width: 780px; margin: 0 auto 16px; }
+    h1 span { background: linear-gradient(90deg, #a5b4fc, #c084fc, #38bdf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { max-width: 660px; margin: 0 auto 28px; color: var(--muted); font-size: 17px; }
+    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; transition: transform .15s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #4f46e5, #7c3aed, #0284c7); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 40px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .card h2 { font-size: 16px; margin-bottom: 8px; color: #fff; }
+    .card p { font-size: 13.5px; color: var(--muted); }
+    .privacy-box { margin-top: 32px; background: rgba(16,185,129,.08); border: 1px solid rgba(52,211,153,.28); border-radius: 14px; padding: 22px; font-size: 14px; }
+    footer { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    footer a { color: #a5b4fc; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="./" class="brand">
+        <img src="./logo.svg" alt="LeadPulse Logo">
+        <span><strong>LeadPulse</strong><small>by Technospheric</small></span>
+      </a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="https://technospheric.com" target="_blank" rel="noopener noreferrer">technospheric.com</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">Chrome Extension v4.0.0 | Manifest V3 | 100% Local-First</div>
+      <h1>Organize Local Businesses in <span>One Fast Side Panel</span></h1>
+      <p class="lead">LeadPulse helps sales teams, agencies, and small business owners organize publicly visible directory listings, manage Focus Mode follow-ups, apply local rules, and export CRM-ready spreadsheets without cloud tracking.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/oampeglnmemidnfhhkkcobkejfecompb" target="_blank" rel="noopener noreferrer">Open Chrome Web Store</a>
+        <a class="btn btn-secondary" href="./privacy/">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h2>1-Click Goal Playbooks &amp; Watchlist</h2>
+        <p>Start immediately with preset filters (No Website, Unclaimed, Top Rated 4.2+, WhatsApp Ready), saved search presets, and recurring weekly market watchlists.</p>
+      </div>
+      <div class="card">
+        <h2>Focus Mode Follow-Up Queue</h2>
+        <p>Work through overdue and due-today prospects one at a time with Call, manual WhatsApp/Email drafts, 1-page PDF snapshots, keyboard triage, and 1-tap outcomes.</p>
+      </div>
+      <div class="card">
+        <h2>Auto-Tag Rules &amp; DNC Safety</h2>
+        <p>Automatically tag or assign prospects on capture, enforce a permanent Do-Not-Contact (DNC) list, normalize E.164 phone numbers, and preview duplicate merges safely.</p>
+      </div>
+      <div class="card">
+        <h2>Flexible Exports &amp; Full Backup</h2>
+        <p>Export Excel (.xlsx), formula-safe CSV, delta-only CSV, custom saved export profiles, vCard, GeoJSON, KML, or full workspace JSON backups with a 30-day reminder.</p>
+      </div>
+      <div class="card">
+        <h2>6 Interface Languages</h2>
+        <p>Switch cleanly between English, Hindi, Spanish, French, Portuguese (Brazil), and German directly inside Settings.</p>
+      </div>
+      <div class="card">
+        <h2>Opt-In Network Permissions</h2>
+        <p>Core organization works fully offline inside IndexedDB. Website contact enrichment, MX email checks, connected spreadsheets, webhooks, and CRM sync prompt only when clicked.</p>
+      </div>
+    </section>
+
+    <section class="privacy-box">
+      <strong>Privacy First by Design:</strong> LeadPulse stores your listings, notes, tags, rules, watchlists, and backups locally inside your browser using IndexedDB. Zero external analytics, zero tracking pixels, and zero developer servers. All outreach drafts strictly open for manual human review.
+    </section>
+
+    <footer>
+      <div>&copy; 2026 <strong>LeadPulse</strong> by <a href="https://technospheric.com" target="_blank" rel="noopener noreferrer">Technospheric</a>. Independent productivity tool.</div>
+      <div><a href="./privacy/">Privacy Policy</a> &middot; <a href="./privacy-policy.html">Static Policy</a> &middot; <a href="mailto:support@technospheric.com">support@technospheric.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
